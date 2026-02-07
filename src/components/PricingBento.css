@@ -1,0 +1,122 @@
+.pricing-section {
+    padding: var(--spacing-xl) 0;
+    background-color: var(--bg-primary);
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.pricing-card {
+    padding: 3rem;
+    border-radius: var(--radius-lg);
+    display: flex;
+    flex-direction: column;
+    transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+    position: relative;
+    overflow: hidden;
+}
+
+.pricing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Card A: Starter */
+.card-starter {
+    background-color: #FFFFFF;
+    border: 1px solid var(--border-color);
+}
+
+/* Card B: Enterprise */
+.card-enterprise {
+    background-color: var(--text-primary);
+    /* Deep Charcoal */
+    color: #FFFFFF;
+}
+
+.card-title {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-description {
+    margin-bottom: 2rem;
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+.price-tag {
+    font-family: var(--font-serif);
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: baseline;
+}
+
+.currency {
+    font-size: 2rem;
+    margin-right: 0.25rem;
+}
+
+.amount {
+    font-size: 4rem;
+    line-height: 1;
+}
+
+.period {
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    margin-left: 0.5rem;
+    opacity: 0.6;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.sub-note {
+    font-size: 0.875rem;
+    opacity: 0.5;
+    margin-bottom: 2rem;
+    margin-top: -0.5rem;
+}
+
+.feature-list {
+    list-style: none;
+    margin-bottom: 3rem;
+    flex: 1;
+}
+
+.feature-list li {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.card-enterprise .feature-list li {
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.feature-list li:last-child {
+    border-bottom: none;
+}
+
+.text-light {
+    color: #FFFFFF;
+}
+
+.text-light-dim {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.card-action {
+    margin-top: auto;
+}
